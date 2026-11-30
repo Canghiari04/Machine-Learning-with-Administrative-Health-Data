@@ -219,4 +219,6 @@ __marimo__/
 
 .not_to_push/
 
-Assignment_1/data
+# Utilities for the assignments
+/Assignment_*/data/
+/utilities/
